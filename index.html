@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Math-ache</title>
+</head>
+<body>
+    <link rel="stylesheet" href="Look.css">
+    <style>body{color:rgb(255, 255, 255)}</style>
+    <div class="container">
+        <img class="responsive" src="Images/calc.png" width="1920" height="1080" alt="Workspace">
+        <img class="hall" src="Images/hallway.png" width="1920" height="1080" alt="Work">
+        <p class="padinput" id="N">Empty</p>
+        <button class="b0" onclick="zero()">0</button>
+        <button class="b1" onclick="one()">1</button>
+        <button class="b2" onclick="two()">2</button>
+        <button class="b3" onclick="three()">3</button>
+        <button class="b4" onclick="four()">4</button>
+        <button class="b5" onclick="five()">5</button>
+        <button class="b6" onclick="six()">6</button>
+        <button class="b7" onclick="seven()">7</button>
+        <button class="b8" onclick="eight()">8</button>
+        <button class="b9" onclick="nine()">9</button>
+        <button class="b-" onclick="minus()">-</button>
+        <button class="bd" onclick="point()">.</button>
+        <button class="bs" onclick="negative2()">Enter</button>
+        <p class="s0">Score: <span id="Score">0</span></p>
+        <p class="s1">Highscore: <span id="Highscore">0</span></p>
+        <p class="s2">Combo: <span id="Combo">0</span></p>
+        <p class="s3">Max Combo: <span id="Maxcombo">0</span></p>
+        <p class="s4">Multiplier: <span id="Multiplier">0</span></p>
+        <button class="Start" onclick="Start()">New game</button>
+        <p class="number1" id="number1">X</p>
+        <p class="factor" id="factor">X</p>
+        <p class="number2" id="number2">X</p>
+        <input class="textbox" type="text" id="username" name="thing" value="">
+        <button class="Submit" onclick="negative()">Submit</button>
+        <p class="t0">Tests:</p>
+        <button class="t1" onclick="randomrandomtest()">Random</button>
+        <button class="t2" onclick="randomizehardtest()">Hard</button>
+        <button class="t3" onclick="randomizemediumtest()">Medium</button>
+        <button class="t4" onclick="randomizesimpletest()">Simple</button>
+        <p class="pain">Timer: <span id="M">X</span></p>
+        <p class="pain2">Judgment: <span id="judge">X</span></p>
+    </div>
+    <div class="character" id="character">
+        <img src="Images/man0000.png" width="1920" height="1080" class="frame f1">
+        <img src="Images/man0001.png" width="1920" height="1080" class="frame f2">
+        <img src="Images/man0002.png" width="1920" height="1080" class="frame f3">
+        <img src="Images/man0003.png" width="1920" height="1080" class="frame f4">
+    </div>
+    <div class="character2" id="character2">
+        <img src="Images/Dayumn0000.png" width="1920" height="1080" class="fram d1">
+        <img src="Images/Dayumn0001.png" width="1920" height="1080" class="fram d2">
+        <img src="Images/Dayumn0002.png" width="1920" height="1080" class="fram d3">
+        <img src="Images/Dayumn0003.png" width="1920" height="1080" class="fram d4">
+    </div>
+    <div class="character3" id="character3">
+        <img src="Images/correct0000.png" width="1920" height="1080" class="fra c1">
+        <img src="Images/correct0001.png" width="1920" height="1080" class="fra c2">
+        <img src="Images/correct0002.png" width="1920" height="1080" class="fra c3">
+        <img src="Images/correct0003.png" width="1920" height="1080" class="fra c4">
+    </div>
+    <div class="character4" id="character4">
+        <img src="Images/False0000.png" width="1920" height="1080" class="fr b1">
+        <img src="Images/False0001.png" width="1920" height="1080" class="fr b2">
+        <img src="Images/False0002.png" width="1920" height="1080" class="fr b3">
+        <img src="Images/False0003.png" width="1920" height="1080" class="fr b4">
+    </div>
+
+    <script src="numb.js"></script>
+
+</body>
+</html>

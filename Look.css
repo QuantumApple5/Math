@@ -1,0 +1,597 @@
+.character {
+  position: relative;
+  left: 0px;
+  bottom: 970px;
+}
+.frame {
+  position: absolute;
+  object-fit: contain;
+  opacity: 0;
+  image-rendering: pixelated;
+  max-width: 80%;
+}
+.character.playing .f1 {
+  animation: frame1 var(--animation-speed) steps(1) forwards;
+}
+.character.playing .f2 {
+  animation: frame2 var(--animation-speed) steps(1) forwards;
+}
+.character.playing .f3 {
+  animation: frame3 var(--animation-speed) steps(1) forwards;
+}
+.character.playing .f4 {
+  animation: frame4 var(--animation-speed) steps(1) forwards;
+}
+@keyframes frame1 {
+  0%, 24.9% { opacity: 1; }
+  25%, 100% { opacity: 0; }
+}
+@keyframes frame2 {
+  0%, 24.9% { opacity: 0; }
+  25%, 49.9% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@keyframes frame3 {
+  0%, 49.9% { opacity: 0; }
+  50%, 74.9% { opacity: 1; }
+  75%, 100% { opacity: 0; }
+}
+@keyframes frame4 {
+  0%, 74.9% { opacity: 0; }
+  75%, 100% { opacity: 1; }
+}
+
+.character2 {
+  position: relative;
+  left: 0%;
+  bottom: 970px;
+}
+.fram {
+  position: absolute;
+  object-fit: contain;
+  opacity: 0;
+  image-rendering: pixelated;
+  max-width: 80%;
+}
+.character2.looping .d1 {
+    animation: frame1 0.4s steps(1) infinite;
+}
+
+.character2.looping .d2 {
+    animation: frame2 0.4s steps(1) infinite;
+}
+
+.character2.looping .d3 {
+    animation: frame3 0.4s steps(1) infinite;
+}
+
+.character2.looping .d4 {
+    animation: frame4 0.4s steps(1) infinite;
+}
+@keyframes fram1 {
+  0%, 24.9% { opacity: 1; }
+  25%, 100% { opacity: 0; }
+}
+@keyframes fram2 {
+  0%, 24.9% { opacity: 0; }
+  25%, 49.9% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@keyframes fram3 {
+  0%, 49.9% { opacity: 0; }
+  50%, 74.9% { opacity: 1; }
+  75%, 100% { opacity: 0; }
+}
+@keyframes fram4 {
+  0%, 74.9% { opacity: 0; }
+  75%, 100% { opacity: 1; }
+}
+
+.character3 {
+  position:relative;
+  left:0%;
+  bottom:970px;
+}
+.fra {
+  position: absolute;
+  object-fit: contain;
+  opacity: 0;
+  image-rendering: pixelated;
+  max-width: 80%;
+}
+.character3.playing .c1 {
+  animation: frame1 0.4s steps(1) forwards;
+}
+.character3.playing .c2 {
+  animation: frame2 0.4s steps(1) forwards;
+}
+.character3.playing .c3 {
+  animation: frame3 0.4s steps(1) forwards;
+}
+.character3.playing .c4 {
+  animation: frame4 0.4s steps(1) forwards;
+}
+@keyframes fra1 {
+  0%, 24.9% { opacity: 1; }
+  25%, 100% { opacity: 0; }
+}
+@keyframes fra2 {
+  0%, 24.9% { opacity: 0; }
+  25%, 49.9% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@keyframes fra3 {
+  0%, 49.9% { opacity: 0; }
+  50%, 74.9% { opacity: 1; }
+  75%, 100% { opacity: 0; }
+}
+@keyframes fra4 {
+  0%, 74.9% { opacity: 0; }
+  75%, 100% { opacity: 1; }
+}
+.character4 {
+  position:relative;
+  left:0px;
+  bottom:970px;
+}
+.fr {
+  position: absolute;
+  object-fit: contain;
+  opacity: 0;
+  image-rendering: pixelated;
+  max-width: 80%;
+}
+.character4.playing .b1 {
+  animation: frame1 0.4s steps(1) forwards;
+}
+.character4.playing .b2 {
+  animation: frame2 0.4s steps(1) forwards;
+}
+.character4.playing .b3 {
+  animation: frame3 0.4s steps(1) forwards;
+}
+.character4.playing .b4 {
+  animation: frame4 0.4s steps(1) forwards;
+}
+@keyframes fr1 {
+  0%, 24.9% { opacity: 1; }
+  25%, 100% { opacity: 0; }
+}
+@keyframes fr2 {
+  0%, 24.9% { opacity: 0; }
+  25%, 49.9% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@keyframes fr3 {
+  0%, 49.9% { opacity: 0; }
+  50%, 74.9% { opacity: 1; }
+  75%, 100% { opacity: 0; }
+}
+@keyframes fr4 {
+  0%, 74.9% { opacity: 0; }
+  75%, 100% { opacity: 1; }
+}
+
+
+
+.container {
+  position: relative;
+  width: 100%;
+  display: inline;
+}
+.container img.responsive {
+  position: absolute;
+  max-width: 100%;
+  height:auto;
+  image-rendering: pixelated;
+}
+.container img.hall {
+  max-width: 80%;
+  height: auto;
+  image-rendering: pixelated;
+}
+.container .b0 {
+  z-index: 10;
+  position: absolute;
+  top: -297px;
+  left: 17.1%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 45px;
+  cursor: pointer;}
+.container .b0:hover {
+  background-color: #555;}
+.container .b1 {
+  z-index: 10;
+  position: absolute;
+  top: -530px;
+  left: 9.2%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 45px;
+  cursor: pointer;}
+.container .b1:hover {
+  background-color: #555;}
+.container .b2 {
+  z-index: 10;
+  position: absolute;
+  top: -530px;
+  left: 17.1%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 45px;
+  cursor: pointer;}
+.container .b2:hover {
+  background-color: #555;}
+.container .b3 {
+  z-index: 10;
+  position: absolute;
+  top: -530px;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 45px;
+  cursor: pointer;}
+.container .b3:hover {
+  background-color: #555;}
+.container .b4 {
+  z-index: 10;
+  position: absolute;
+  top: -455px;
+  left: 9.2%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 45px;
+  cursor: pointer;}
+.container .b4:hover {
+  background-color: #555;}
+.container .b5 {
+  z-index: 10;
+  position: absolute;
+  top: -455px;
+  left: 17.1%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 45px;
+  cursor: pointer;}
+.container .b5:hover {
+  background-color: #555;}
+.container .b6 {
+  z-index: 10;
+  position: absolute;
+  top: -455px;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 45px;
+  cursor: pointer;}
+.container .b6:hover {
+  background-color: #555;}
+.container .b7 {
+  z-index: 10;
+  position: absolute;
+  top: -379px;
+  left: 9.2%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 45px;
+  cursor: pointer;}
+.container .b7:hover {
+  background-color: #555;}
+.container .b8 {
+  z-index: 10;
+  position: absolute;
+  top: -379px;
+  left: 17.1%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 45px;
+  cursor: pointer;}
+.container .b8:hover {
+  background-color: #555;}
+.container .b9 {
+  z-index: 10;
+  position: absolute;
+  top: -379px;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 45px;
+  cursor: pointer;}
+.container .b9:hover {
+  background-color: #555;}
+.container .b- {
+  z-index: 10;
+  position: absolute;
+  top: -297px;
+  left: 9.2%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 50px;
+  cursor: pointer;}
+.container .b-:hover {
+  background-color: #555;}
+.container .bd {
+  z-index: 10;
+  position: absolute;
+  top: -297px;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 50px;
+  cursor: pointer;}
+.container .bd:hover {
+  background-color: #555;}
+.container .bs {
+  z-index: 10;
+  position: absolute;
+  top: -220px;
+  left: 17.1%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  padding: 5px 80px;
+  cursor: pointer;}
+.container .bs:hover {
+  background-color: #555;}
+.container .padinput {
+  z-index: 10;
+  position: absolute;
+  top: -677px;
+  left: 14.5%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 25px;
+  padding: 0px 0px;}
+
+.container .s0 {
+  z-index: 10;
+  position: absolute;
+  top: -90px;
+  left: 10.5%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  padding: 0px 0px;}
+.container .s1 {
+  z-index: 10;
+  position: absolute;
+  top: -60px;
+  left: 11%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 15px;
+  padding: 0px 0px;}
+.container .s2 {
+  z-index: 10;
+  position: absolute;
+  top: -90px;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  padding: 0px 0px;}
+.container .s3 {
+  z-index: 10;
+  position: absolute;
+  top: -60px;
+  left: 20.5%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 15px;
+  padding: 0px 0px;}
+.container .s4 {
+  z-index: 10;
+  position: absolute;
+  top: -760px;
+  left: 6.5%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 15px;
+  padding: 0px 0px;}
+.container .Start {
+  z-index: 10;
+  position: absolute;
+  top: -705px;
+  left: 9%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  padding: 0px 10px;}
+  .container .Start:hover {
+  background-color: #555;}
+.container .number1 {
+  z-index: 10;
+  position: absolute;
+  top: -800px;
+  left: 4%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 0, 0);
+  font-size: 25px;
+  padding: 0px 0px;}
+.container .factor {
+  z-index: 10;
+  position: absolute;
+  top: -800px;
+  left: 6%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 133, 133);
+  font-size: 25px;
+  padding: 0px 0px;}
+.container .number2 {
+  z-index: 10;
+  position: absolute;
+  top: -800px;
+  left: 8%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 0, 0);
+  font-size: 25px;
+  padding: 0px 0px;}
+.container .textbox {
+  z-index: 10;
+  position: absolute;
+  top: -775px;
+  left: 17%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  width: 150px;
+  padding: 0px 0px;}
+.container .Submit {
+  z-index: 10;
+  position: absolute;
+  top: -750px;
+  left: 17%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  padding: 0px 40px;}
+.container .Submit:hover {
+  background-color: #555;}
+.container .t0 {
+  z-index: 10;
+  position: absolute;
+  top: -88px;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  padding: 0px 0px;}
+.container .t1 {
+  z-index: 10;
+  position: absolute;
+  top: -50px;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 10px;
+  padding: 0px 20px;}
+.container .t1:hover {
+  background-color: #555;}
+.container .t2 {
+  z-index: 10;
+  position: absolute;
+  top: -35px;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 10px;
+  padding: 0px 29px;}
+.container .t2:hover {
+  background-color: #555;}
+.container .t3 {
+  z-index: 10;
+  position: absolute;
+  top: -20px;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 10px;
+  padding: 0px 21px;}
+.container .t3:hover {
+  background-color: #555;}
+.container .t4 {
+  z-index: 10;
+  position: absolute;
+  top: -5px;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 10px;
+  padding: 0px 24px;}
+.container .t4:hover {
+  background-color: #555;}
+.container .pain {
+  z-index: 10;
+  position: absolute;
+  top: -670px;
+  left: 31%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  padding: 0px 0px;}
+.container .pain2 {
+  z-index: 10;
+  position: absolute;
+  top: -40px;
+  left: 17%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  padding: 0px 0px;}
